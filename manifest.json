@@ -1,0 +1,25 @@
+{
+  "name": "Conteo Vehicular E02",
+  "short_name": "Conteo E02",
+  "description": "Conteo vehicular táctil E02 con soporte offline, turnos 12h/24h y vía alternativa.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
